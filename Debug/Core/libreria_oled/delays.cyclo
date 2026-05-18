@@ -1,0 +1,3 @@
+../Core/libreria_oled/delays.c:15:6:delay_us_dwt_init	1
+../Core/libreria_oled/delays.c:24:6:delay_us_dwt	2
+../Core/libreria_oled/delays.c:65:6:Delay_ms	1
